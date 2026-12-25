@@ -30,9 +30,9 @@ Control Kodi and monitor playback from a phone or computer using a web browser. 
 
 ## Screenshots · 界面预览
 
-| Remote Control & System Monitoring<br>遥控与系统监控 | Playback & Dolby Vision Monitoring<br>播放与杜比视界监控 | Cloud Storage<br>网盘管理 |
-| :---: | :---: | :---: |
-| [![Remote Control & System Monitoring](screenshots/remote.png)](screenshots/remote.png) | [![Playback & Dolby Vision Monitoring](screenshots/playback.png)](screenshots/playback.png) | [![Cloud Storage](screenshots/cloud.png)](screenshots/cloud.png) |
+| Remote Control & System Monitoring<br>遥控与系统监控 | Playback & Dolby Vision Monitoring<br>播放与杜比视界监控 | Music Playback & Live Spectrum<br>音乐播放与实时频谱 | Cloud Storage<br>网盘管理 |
+| :---: | :---: | :---: | :---: |
+| [![Remote Control & System Monitoring](screenshots/remote.png)](screenshots/remote.png) | [![Playback & Dolby Vision Monitoring](screenshots/playback.png)](screenshots/playback.png) | [![Music Playback & Live Spectrum](screenshots/music.png)](screenshots/music.png) | [![Cloud Storage](screenshots/cloud.png)](screenshots/cloud.png) |
 
 ---
 
